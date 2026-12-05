@@ -10,8 +10,8 @@
   <a href="https://discord.gg/X7WnTVTSHM"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Skyrim-1.6.1170-1f6feb" alt="Skyrim 1.6.1170">
   <img src="https://img.shields.io/badge/Mods-1000%2B-2ea043" alt="1000+ mods">
-  <img src="https://img.shields.io/badge/Download-90%20GB-d29922" alt="90 GB download">
-  <img src="https://img.shields.io/badge/Install-133%20GB-d29922" alt="133 GB install">
+  <img src="https://img.shields.io/badge/Download-107%20GB-d29922" alt="107 GB download">
+  <img src="https://img.shields.io/badge/Install-177%20GB-d29922" alt="177 GB install">
   <img src="https://img.shields.io/badge/Wabbajack-ready-8957e5" alt="Wabbajack">
   <img src="https://img.shields.io/badge/Controller-supported-f0883e" alt="Controller">
 </p>
@@ -26,12 +26,22 @@ DovahKing is a Skyrim Special Edition modlist by **FluffyTheDemon** that keeps t
 
 ## 📋 Requirements
 
-- **Skyrim Special Edition** on Steam, version **1.6.1170**, with the **Anniversary Edition** content
+- **Skyrim Special Edition** on Steam, version **1.6.1170**, with the **Anniversary Edition** content. Steam now auto-updates Skyrim to **1.7**, and Wabbajack will fail if your Steam install isn't on 1.6.1170.
 - A **Nexus Mods** account (Premium makes downloads automatic; free works with manual clicks)
 - [Wabbajack](https://www.wabbajack.org/)
-- **Disk space:** about a **90 GB download** and a **133 GB install**, so plan for roughly **225 GB free** if you keep the downloads. An SSD is strongly recommended.
-- A clean, unmodded Steam install. DovahKing uses its own **Stock Game** folder, so your Steam files stay untouched.
+- **Disk space:** about a **107 GB download** and a **177 GB install**, so plan for roughly **285 GB free** if you keep the downloads. The `.wabbajack` file itself is about **14 GB**. An SSD is strongly recommended.
+- A clean, unmodded Steam install. DovahKing uses its own **Stock Game** folder, so your Steam files stay untouched after install. Wabbajack still reads that Steam copy during installation, though, so it has to be 1.6.1170.
 - 🐧 **Linux:** the `.wabbajack` file installs fine with [Jackify](https://github.com/Omni-guides/Jackify), but run MO2 with **GE-Proton** (installable via [ProtonUp-Qt](https://davidotek.github.io/protonup-qt/)).
+
+If Steam already updated you to 1.7, downgrade before installing. Open the Steam console (`Win + R`, then `steam://open/console`) and run these one at a time, waiting for each to finish:
+
+```
+download_depot 489830 489831 8442952117333549665
+download_depot 489830 489832 8042843504692938467
+download_depot 489830 489833 1914580699073641964
+```
+
+Copy the contents of `depot_489831`, `depot_489832` and `depot_489833` from `Steam\steamapps\content\app_489830` into your Skyrim Special Edition folder and overwrite when asked. Then, in Steam, set Skyrim's updates to **Only update this game when I launch it**, and launch the list through SKSE in MO2, not Steam's Play button. A full walkthrough is in this [Nexus downgrade guide](https://www.nexusmods.com/skyrimspecialedition/articles/12471).
 
 ## 🧰 Before you install
 
@@ -65,23 +75,25 @@ Wabbajack will ask for these two during install. You can also grab them ahead of
 
 ## 🖥️ Profiles
 
-| Profile | Resolution | Mode |
-|---|---|---|
-| 01 / 02 | 1920×1080 | Quality / Performance |
-| 03 / 04 | 2560×1440 | Quality / Performance |
-| 05 / 06 | 3840×2160 (4K) | Quality / Performance |
-| 07 / 08 | 2560×1080 ultrawide | Quality / Performance |
-| 09 / 10 | 3440×1440 ultrawide | Quality / Performance |
+Pick the profile that matches your monitor. All five use the same full-resolution textures.
 
-**Performance** profiles use VRAMr-optimized textures and lighter settings. **Quality** profiles use full-resolution textures.
+| Profile | Resolution |
+|---|---|
+| 1080p | 1920×1080 |
+| 1440p | 2560×1440 |
+| 4K | 3840×2160 |
+| Ultrawide 2560x1080 | 2560×1080 |
+| Ultrawide 3440x1440 | 3440×1440 |
 
 ## 🎨 Highlights
 
-- **Visuals:** Community Shaders with a warmer, slightly brighter Tabula Rasa preset, plus pre-built terrain, object and tree LOD and a grass cache
-- **Gear:** hundreds of new armors and weapons that fit the world
-- **World:** richer cities, interiors, clutter and lighting
-- **Combat:** fun and responsive, without being punishing
-- **Controller:** Wheeler radial menu on the left bumper with a Nordic-style skin
+- **Visuals:** Community Shaders with a warmer, slightly brighter Tabula Rasa preset, Obsidian Weathers, and lighting from Lux, Lux Orbis and Lux Via. The forests are huge, thanks to Fabled Forests and Forest Fragments, plus Happy Little Trees. Terrain, object and tree LOD and a grass cache come pre-built.
+- **Perk system:** A massive perk tree built around Vokriinator Black, which brings Ordinator, Vokrii, Adamant, Path of Sorcery and SPERG together, plus Subclasses of Skyrim 2, Wintersun and Experience. Magic is just as big, with Apocalypse, Odin, Mysticism and Triumvirate.
+- **World:** JK's city, interior and outskirts overhauls, Interesting NPCs (3DNPC), new homes like JK's Riverfall Cottage, and Honed Metal for commissioning crafts.
+- **Gear:** hundreds of new armors and weapons that fit the world, including Immersive Armors, Skyrim Weapons Expansion and Cloaks of Skyrim.
+- **Combat:** fun and responsive, without being punishing. For Honor and Additional Attack combos (on the Left Bumper) sit alongside Valhalla Combat and Precision.
+- **Characters:** fully voiced followers including Recorder, Inigo, Lucien and Kaidan 2, with vampire and werewolf overhauls from Sacrosanct and Growl.
+- **Controller and UI:** Nordic UI, and a Wheeler radial menu on D-pad Left. The full button map, including the Left Bumper combos, is in the [Controller layout](#controller-layout) section below.
 
 ## 🎮 First launch
 
@@ -92,7 +104,7 @@ Wabbajack will ask for these two during install. You can also grab them ahead of
 
 - **Don't ever press Unlock no matter what!**
 - Run LOOT or change the load order. It's hand-tuned.
-- Update Skyrim past 1.6.1170.
+- Update Skyrim past 1.6.1170. Steam will try to auto-update it to 1.7.
 - Remove the `DovahKing - ` patch mods. They hold the list's custom fixes.
 
 ## 🎮 Controller layout
