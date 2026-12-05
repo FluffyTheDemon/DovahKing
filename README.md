@@ -3,13 +3,13 @@
 </p>
 
 <h1 align="center">DovahKing</h1>
-<p align="center"><b>A warm, lived-in Skyrim, 800+ mods, one click with Wabbajack.</b></p>
+<p align="center"><b>A warm, lived-in Skyrim, 1000+ mods, one click with Wabbajack.</b></p>
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1_AdQrTesoUdvNKUgXkzlAJ_X1Wq9aB0Z/view?usp=sharing"><img src="https://img.shields.io/badge/Download-DovahKing.wabbajack-4285F4?logo=googledrive&logoColor=white" alt="Download"></a>
   <a href="https://discord.gg/X7WnTVTSHM"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Skyrim-1.6.1170-1f6feb" alt="Skyrim 1.6.1170">
-  <img src="https://img.shields.io/badge/Mods-800%2B-2ea043" alt="800+ mods">
+  <img src="https://img.shields.io/badge/Mods-1000%2B-2ea043" alt="1000+ mods">
   <img src="https://img.shields.io/badge/Download-90%20GB-d29922" alt="90 GB download">
   <img src="https://img.shields.io/badge/Install-133%20GB-d29922" alt="133 GB install">
   <img src="https://img.shields.io/badge/Wabbajack-ready-8957e5" alt="Wabbajack">
@@ -94,6 +94,14 @@ Wabbajack will ask for these two during install. You can also grab them ahead of
 - Run LOOT or change the load order. It's hand-tuned.
 - Update Skyrim past 1.6.1170.
 - Remove the `DovahKing - ` patch mods. They hold the list's custom fixes.
+
+## 🎮 Controller layout
+
+DovahKing is built for controller. Here's the full layout, including combos and menu controls:
+
+<p align="center">
+  <img src="assets/controller-layout.png" alt="DovahKing controller layout" width="100%">
+</p>
 
 ## 💬 Support
 
