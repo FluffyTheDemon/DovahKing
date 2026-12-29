@@ -10,8 +10,8 @@
   <a href="https://discord.gg/X7WnTVTSHM"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Skyrim-1.6.1170-1f6feb" alt="Skyrim 1.6.1170">
   <img src="https://img.shields.io/badge/Mods-1000%2B-2ea043" alt="1000+ mods">
-  <img src="https://img.shields.io/badge/Download-107%20GB-d29922" alt="107 GB download">
-  <img src="https://img.shields.io/badge/Install-177%20GB-d29922" alt="177 GB install">
+  <img src="https://img.shields.io/badge/Download-88%20GB-d29922" alt="88 GB download">
+  <img src="https://img.shields.io/badge/Install-152%20GB-d29922" alt="152 GB install">
   <img src="https://img.shields.io/badge/Wabbajack-ready-8957e5" alt="Wabbajack">
   <img src="https://img.shields.io/badge/Controller-supported-f0883e" alt="Controller">
 </p>
@@ -29,7 +29,7 @@ DovahKing is a Skyrim Special Edition modlist by **FluffyTheDemon** that keeps t
 - **Skyrim Special Edition** on Steam, version **1.6.1170**, with the **Anniversary Edition** content. Steam now auto-updates Skyrim to **1.7**, and Wabbajack will fail if your Steam install isn't on 1.6.1170.
 - A **Nexus Mods** account (Premium makes downloads automatic; free works with manual clicks)
 - [Wabbajack](https://www.wabbajack.org/)
-- **Disk space:** about a **107 GB download** and a **177 GB install**, so plan for roughly **285 GB free** if you keep the downloads. The `.wabbajack` file itself is about **14 GB**. An SSD is strongly recommended.
+- **Disk space:** about an **88 GB download** and a **152 GB install**, so plan for roughly **240 GB free** if you keep the downloads. The `.wabbajack` file itself is about **5.6 GB**. An SSD is strongly recommended.
 - A clean, unmodded Steam install. DovahKing uses its own **Stock Game** folder, so your Steam files stay untouched after install. Wabbajack still reads that Steam copy during installation, though, so it has to be 1.6.1170.
 - 🐧 **Linux:** the `.wabbajack` file installs fine with [Jackify](https://github.com/Omni-guides/Jackify), but run MO2 with **GE-Proton** (installable via [ProtonUp-Qt](https://davidotek.github.io/protonup-qt/)).
 
